@@ -1,0 +1,9 @@
+name: ElyJMessage
+version: '${version}'
+
+main: dev.birrii.elyJMessage.ElyJMessage
+api-version: '26.3'
+load: POSTWORLD
+
+authors: [ birrii ]
+website: https://birrii.dev
